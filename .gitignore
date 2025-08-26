@@ -1,0 +1,150 @@
+# Byte-compiled / optimized / DLL files
+
+__pycache__/
+*.py[cod]
+*\$py.class
+
+# Jupyter checkpoints and autosaves
+
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.nbconvert.ipynb
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+ENV/
+.conda/
+*.conda
+*.egg-info/
+pip-wheel-metadata/
+
+# Python packaging/build
+
+build/
+dist/
+*.egg
+.eggs/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Logs and debug
+
+logs/
+*.log
+nohup.out
+
+# Data and artifacts (keep code light)
+
+data/
+datasets/
+.raw/
+.cache/
+.cached/
+.tmp/
+tmp/
+outputs/
+artifacts/
+checkpoints/
+models/
+runs/
+wandb/
+mlruns/
+
+# Large binaries (optional: keep plots if needed)
+
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.npz
+*.npy
+
+# Generated figures/reports (uncomment to exclude saved plots)
+
+# figures/
+
+# reports/
+
+# plots/
+
+# Notebook-specific caches
+
+.ipynb_checkpoints/
+.profile
+.jupyter/
+*.bak
+*.swp
+*.swo
+
+# IDE/editor
+
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.iml
+
+# Coverage/testing
+
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.pytest_cache/
+pytest_cache/
+.pyre/
+.pytype/
+coverage.xml
+
+# Environment/config secrets (customize as needed)
+
+.env
+.env.*
+*.env
+*.secret
+secrets.*
+credentials.*
+token.*
+*.pem
+*.key
+
+# Project-specific ignores (adjust paths if different)
+
+# CIFAR-10 cache downloaded by torchvision
+
+data/cifar-10-batches-py/
+data/cifar-10-python.tar.gz
+
+# UCF11 dataset and helper outputs
+
+UCF11/
+*.mpg
+*.rar
+output_UCF11_csv/
+train_map.csv
+val_map.csv
+test_map.csv
+
+# Colab/Kaggle artifacts
+
+*.ipynb_save
+*.ipynb_checkpoints
+/.config/
+drive/
+kaggle.json
+
+# VSCode Python/Jupyter artifacts
+
+*.pyproj
+*.vcxproj
+*.sln
+
+

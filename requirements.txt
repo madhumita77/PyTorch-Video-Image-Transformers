@@ -1,0 +1,11 @@
+torch
+torchvision
+pandas
+numpy
+opencv-python
+matplotlib
+scikit-learn
+imageio
+tqdm
+google-colab
+notebook
